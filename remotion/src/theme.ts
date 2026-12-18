@@ -6,19 +6,14 @@ export const DURATION = 1275;
 export const SCENE_STARTS = [12, 187, 274, 449, 651, 842, 1021];
 
 export const C = {
-  bg: "#05070d",
-  ink: "#f1f5f9",
-  dim: "#94a3b8",
-  faint: "rgba(148,163,184,0.55)",
-  cyan: "#22d3ee",
-  blue: "#3b82f6",
-  violet: "#a78bfa",
-  green: "#4ade80",
-  amber: "#fbbf24",
-  red: "#f43f5e",
-  glass: "rgba(148,163,184,0.07)",
-  glassBorder: "rgba(148,163,184,0.20)",
+  bg: "#F4F1EA",
+  ink: "#141414",
+  muted: "rgba(20,20,20,0.55)",
+  faint: "rgba(20,20,20,0.32)",
+  line: "rgba(20,20,20,0.16)",
+  accent: "#FF4400",
+  soft: "rgba(255,68,0,0.08)",
 };
 
-export const DISPLAY = "'Inter', 'InterVariable', sans-serif";
-export const MONO = "'JetBrains Mono', monospace";
+export const DISPLAY = "'Inter', sans-serif";
+export const SERIF = "'Instrument Serif', Georgia, serif";
