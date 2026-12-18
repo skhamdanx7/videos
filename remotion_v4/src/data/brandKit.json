@@ -1,0 +1,34 @@
+{
+  "name": "Deep Charcoal & Amber Luxury",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "safeZone": {
+    "top": 260,
+    "bottom": 480,
+    "left": 80,
+    "right": 150
+  },
+  "colors": {
+    "bgPrimary": "#0D0B0A",
+    "bgGlow": "#2B1F14",
+    "cardSurface": "rgba(28, 23, 19, 0.82)",
+    "cardBorder": "rgba(245, 158, 11, 0.34)",
+    "textPrimary": "#FAF7F2",
+    "textMuted": "#A8A29E",
+    "accent": "#F59E0B",
+    "accentSoft": "rgba(245, 158, 11, 0.16)"
+  },
+  "fonts": {
+    "heading": "Playfair Display",
+    "body": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "spring": {
+    "damping": 19,
+    "stiffness": 105,
+    "mass": 0.95
+  }
+}

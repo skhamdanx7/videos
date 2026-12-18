@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "title": "Gemini 4 Carbon",
+    "slug": "gemini-4-carbon-short",
+    "fps": 30,
+    "durationInSeconds": 56.48,
+    "voice": "en-US-AndrewNeural",
+    "audio": {
+      "voiceoverFile": "audio/voiceover.mp3",
+      "bgMusicFile": "audio/ambient_pad.mp3",
+      "masterMixFile": "audio/master_mix.mp3",
+      "bgMusicVolume": 0.14
+    }
+  },
+  "scenes": [
+    {
+      "id": "part_01",
+      "startSec": 0.0,
+      "endSec": 5.524,
+      "component": "HeroText",
+      "sfx": "whoosh_soft",
+      "props": {
+        "eyebrow": "FRONTIER REASONING",
+        "headline": "Meet Gemini 4 Carbon",
+        "highlightWord": "Carbon",
+        "subtext": "Google's flagship model for the hardest work.",
+        "anim": "maskUp"
+      },
+      "captionText": "Google quietly built a powerhouse for the hardest problems. Meet Gemini 4 Carbon."
+    },
+    {
+      "id": "part_02",
+      "startSec": 5.524,
+      "endSec": 10.616,
+      "component": "QuoteCard",
+      "sfx": "pop_subtle",
+      "props": {
+        "eyebrow": "MODEL PICKER LABEL",
+        "headline": "Most Complex Work",
+        "highlightWord": "Complex",
+        "subtext": "Not an everyday chatbot. A deep reasoning engine built for multi-step workflows.",
+        "anim": "blurIn"
+      },
+      "captionText": "Inside the Gemini app, it carries one bold label: Most complex work."
+    },
+    {
+      "id": "part_03",
+      "startSec": 10.616,
+      "endSec": 16.98,
+      "component": "IconCallout",
+      "sfx": "chime_gold",
+      "props": {
+        "eyebrow": "BUILT FOR HEAVY LIFTING",
+        "headline": "Four Core Domains",
+        "highlightWord": "Domains",
+        "items": [
+          {
+            "icon": "code",
+            "label": "Software Engineering",
+            "syncWord": "software"
+          },
+          {
+            "icon": "search",
+            "label": "Deep Research",
+            "syncWord": "research"
+          },
+          {
+            "icon": "flask",
+            "label": "Math & Science Analysis",
+            "syncWord": "math"
+          },
+          {
+            "icon": "brain",
+            "label": "Complex Problem Solving",
+            "syncWord": "reasoning"
+          }
+        ],
+        "anim": "maskLeft"
+      },
+      "captionText": "It targets software engineering, deep research, science, math, and high-stakes reasoning."
+    },
+    {
+      "id": "part_04",
+      "startSec": 16.98,
+      "endSec": 22.216,
+      "component": "StatCard",
+      "sfx": "counter_tick",
+      "props": {
+        "eyebrow": "MULTI-STEP DEPTH",
+        "headline": "End-to-End Workflows",
+        "highlightWord": "Workflows",
+        "statStart": 0,
+        "statEnd": 4,
+        "statDecimals": 0,
+        "statSuffix": "x",
+        "subtext": "Engineered across 4 flagship technical disciplines.",
+        "anim": "riseFade",
+        "countSyncWord": "multi-step"
+      },
+      "captionText": "Instead of quick surface answers, it plans and reasons through multi-step workflows."
+    },
+    {
+      "id": "part_05",
+      "startSec": 22.216,
+      "endSec": 26.564,
+      "component": "HeroText",
+      "sfx": "whoosh_soft",
+      "props": {
+        "eyebrow": "PRECISION CONTROL",
+        "headline": "Tune Thinking Depth",
+        "highlightWord": "Thinking",
+        "subtext": "Adjust reasoning effort right from the Thinking level menu.",
+        "anim": "slideRight"
+      },
+      "captionText": "You can even dial how hard it thinks using the built-in Thinking level menu."
+    },
+    {
+      "id": "part_06",
+      "startSec": 26.564,
+      "endSec": 32.016,
+      "component": "ComparisonCard",
+      "sfx": "pop_subtle",
+      "props": {
+        "eyebrow": "DUAL EXECUTION",
+        "headline": "Two Powerful Modes",
+        "highlightWord": "Modes",
+        "rows": [
+          {
+            "badge": "CHAT MODE",
+            "title": "Conversational Partner",
+            "desc": "Interactive deep analysis & iteration",
+            "active": false,
+            "syncWord": "chat"
+          },
+          {
+            "badge": "TASK MODE",
+            "title": "Autonomous Execution",
+            "desc": "Runs demanding multi-step workflows",
+            "active": true,
+            "syncWord": "task"
+          }
+        ],
+        "anim": "scaleIn"
+      },
+      "captionText": "Use it in conversational Chat mode, or unleash it inside autonomous Task mode."
+    },
+    {
+      "id": "part_07",
+      "startSec": 32.016,
+      "endSec": 37.204,
+      "component": "StatCard",
+      "sfx": "counter_tick",
+      "props": {
+        "eyebrow": "GEMINI 4 LINEUP",
+        "headline": "Three Distinct Tiers",
+        "highlightWord": "Tiers",
+        "statStart": 0,
+        "statEnd": 3,
+        "statDecimals": 0,
+        "statSuffix": "",
+        "subtext": "Hydrogen, Argon, and Carbon at the very top.",
+        "anim": "trackingIn",
+        "countSyncWord": "three"
+      },
+      "captionText": "In the Gemini 4 family, Google splits performance across three clear tiers."
+    },
+    {
+      "id": "part_08",
+      "startSec": 37.204,
+      "endSec": 43.784,
+      "component": "ComparisonCard",
+      "sfx": "chime_gold",
+      "props": {
+        "eyebrow": "WHERE CARBON SITS",
+        "headline": "Top Of Stack",
+        "highlightWord": "Stack",
+        "rows": [
+          {
+            "badge": "4 HYDROGEN",
+            "title": "Everyday Speed",
+            "desc": "Free, Plus, Pro & Ultra",
+            "active": false,
+            "syncWord": "hydrogen"
+          },
+          {
+            "badge": "4 ARGON",
+            "title": "Complex Tasks",
+            "desc": "Google AI Pro & Ultra",
+            "active": false,
+            "syncWord": "argon"
+          },
+          {
+            "badge": "4 CARBON",
+            "title": "Frontier Reasoning",
+            "desc": "Exclusive to Google AI Ultra",
+            "active": true,
+            "syncWord": "carbon"
+          }
+        ],
+        "anim": "flipIn"
+      },
+      "captionText": "Hydrogen handles everyday speed, Argon handles complex tasks, and Carbon leads the frontier."
+    },
+    {
+      "id": "part_09",
+      "startSec": 43.784,
+      "endSec": 50.916,
+      "component": "IconCallout",
+      "sfx": "pop_subtle",
+      "props": {
+        "eyebrow": "GOOGLE AI ULTRA",
+        "headline": "Available Everywhere",
+        "highlightWord": "Everywhere",
+        "items": [
+          {
+            "icon": "globe",
+            "label": "Web App",
+            "syncWord": "web"
+          },
+          {
+            "icon": "smartphone",
+            "label": "Android & iOS",
+            "syncWord": "android"
+          },
+          {
+            "icon": "laptop",
+            "label": "macOS Desktop",
+            "syncWord": "macos"
+          }
+        ],
+        "anim": "waveIn"
+      },
+      "captionText": "It is exclusive to Google AI Ultra across Web, Android, iOS, and macOS Desktop."
+    },
+    {
+      "id": "part_10",
+      "startSec": 50.916,
+      "endSec": 56.482,
+      "component": "HeroText",
+      "sfx": "chime_gold",
+      "props": {
+        "eyebrow": "THE VERDICT",
+        "headline": "Built For Builders",
+        "highlightWord": "Builders",
+        "subtext": "Would you put Carbon to work on your next project?",
+        "anim": "pop"
+      },
+      "captionText": "If you build complex systems, this is the tier to watch. Drop your thoughts below."
+    }
+  ]
+}
