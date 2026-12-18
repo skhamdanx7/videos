@@ -1,6 +1,6 @@
 import React from "react";
 import { useCurrentFrame, useVideoConfig, interpolate, spring, Easing } from "remotion";
-import { C, DISPLAY, SERIF, GROTESK, BLACK, gradientFill } from "./theme";
+import { C, DISPLAY, SERIF, GROTESK, BLACK, BEBAS, gradientFill } from "./theme";
 import { cueFrame, cueEnd, rel } from "./timing";
 
 const ci = (f: number, a: number, b: number, from = 0, to = 1) =>
@@ -148,11 +148,11 @@ export const SceneTitle: React.FC = () => {
   const wStart = rel(T, cueFrame("work"));
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", width: "100%" }}>
-      <div style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: 27, letterSpacing: 11, color: C.muted, opacity: ci(f, 2, 16) }}>
+      <div style={{ fontFamily: BEBAS, fontWeight: 400, fontSize: 34, letterSpacing: 12, color: C.muted, opacity: ci(f, 2, 16) }}>
         A 45-SECOND GUIDE
       </div>
       <div style={{ height: 56 }} />
-      <MaskUp at={rel(T, cueFrame("how"))} style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 94, lineHeight: 1.08, letterSpacing: -1, color: C.ink, whiteSpace: "nowrap" }}>
+      <MaskUp at={rel(T, cueFrame("how"))} style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 106, lineHeight: 1.02, letterSpacing: 0, color: C.ink, whiteSpace: "nowrap" }}>
         HOW AI CAN
       </MaskUp>
       <div style={{ display: "flex", justifyContent: "center", gap: `${(0.24 * 100).toFixed(0)}px`, overflow: "hidden" }}>
@@ -160,7 +160,7 @@ export const SceneTitle: React.FC = () => {
           <PopScale
             key={w}
             at={wStart + [0, 2, 5][i]}
-            style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 94, lineHeight: 1.08, letterSpacing: -1, ...(i === 0 ? { color: C.ink } : gradientFill) }}
+            style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 106, lineHeight: 1.02, letterSpacing: 0, ...(i === 0 ? { color: C.ink } : gradientFill) }}
           >
             {w}
           </PopScale>
@@ -171,7 +171,7 @@ export const SceneTitle: React.FC = () => {
         {ways.map((w, i) => (
           <React.Fragment key={w}>
             {i > 0 && <div style={{ width: 8, height: 8, borderRadius: 4, background: C.accent, opacity: ci(f, [26, 33, 38, 45][i], [34, 41, 46, 53][i]) }} />}
-            <div style={{ fontFamily: DISPLAY, fontWeight: 600, fontSize: 34, color: C.muted, opacity: ci(f, [26, 33, 38, 45][i], [34, 41, 46, 53][i]) }}>
+            <div style={{ fontFamily: BEBAS, fontWeight: 400, fontSize: 38, letterSpacing: 2, color: C.muted, opacity: ci(f, [26, 33, 38, 45][i], [34, 41, 46, 53][i]) }}>
               {w}
             </div>
           </React.Fragment>
@@ -203,7 +203,7 @@ export const SceneWrite: React.FC = () => {
     <div style={{ width: "100%" }}>
       <PopScale at={rel(WR, cueFrame("One"))} style={{ display: "flex", alignItems: "flex-end", gap: 30, marginBottom: 40 }}>
         <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 170, lineHeight: 0.85, color: "transparent", WebkitTextStroke: `3px ${C.accent}` }}>01</div>
-        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 86, color: C.ink, letterSpacing: -1, lineHeight: 0.95 }}>Writes</div>
+        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 96, color: C.ink, letterSpacing: 0, lineHeight: 0.95 }}>Writes</div>
       </PopScale>
       <SlideX at={rel(WR, cueFrame("Emails"))} dir={1} style={{ borderBottom: `2px solid ${C.line}`, padding: "36px 6px", display: "flex", alignItems: "center", gap: 34 }}>
         <div style={{ width: 16, height: 16, background: C.accent }} />
@@ -227,7 +227,7 @@ const KineticWord: React.FC<{ word: string; at: number; dimAt: number; active: b
   const dim = ci(f, dimAt, dimAt + 9);
   return (
     <div style={{ opacity: p * (active ? 1 : 1 - dim * 0.78), filter: `blur(${(1 - p) * 14}px)`, transform: `scale(${(0.94 + 0.06 * p) * (active ? 1 : 1 - dim * 0.03)})`, transformOrigin: "left center" }}>
-      <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 100, letterSpacing: -2, lineHeight: 1.12, color: C.ink }}>
+      <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 112, letterSpacing: 0, lineHeight: 1.08, color: C.ink }}>
         {word}
       </div>
     </div>
@@ -240,7 +240,7 @@ export const SceneCode: React.FC = () => {
     <div style={{ width: "100%" }}>
       <PopScale at={rel(CD, cueFrame("Two"))} style={{ display: "flex", alignItems: "flex-end", gap: 30, marginBottom: 40 }}>
         <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 170, lineHeight: 0.85, color: "transparent", WebkitTextStroke: `3px ${C.accent}` }}>02</div>
-        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 86, color: C.ink, letterSpacing: -1, lineHeight: 0.95 }}>Codes with you</div>
+        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 96, color: C.ink, letterSpacing: 0, lineHeight: 0.95 }}>Codes with you</div>
       </PopScale>
       <div style={{ height: 40 }} />
       <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
@@ -287,7 +287,7 @@ export const SceneOrganize: React.FC = () => {
     <div style={{ width: "100%" }}>
       <PopScale at={rel(OR, cueFrame("Three"))} style={{ display: "flex", alignItems: "flex-end", gap: 30, marginBottom: 40 }}>
         <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 170, lineHeight: 0.85, color: "transparent", WebkitTextStroke: `3px ${C.accent}` }}>03</div>
-        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 86, color: C.ink, letterSpacing: -1, lineHeight: 0.95 }}>Organizes</div>
+        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 96, color: C.ink, letterSpacing: 0, lineHeight: 0.95 }}>Organizes</div>
       </PopScale>
       <div style={{ display: "flex", flexDirection: "column", width: "100%" }}>
         <CheckRow label="Meetings, summarized" at={rel(OR, cueFrame("Meetings"))} checkAt={rel(OR, cueEnd("summarized"))} />
@@ -316,7 +316,7 @@ export const SceneLearn: React.FC = () => {
     <div style={{ width: "100%" }}>
       <PopScale at={rel(LR, cueFrame("learns"))} style={{ display: "flex", alignItems: "flex-end", gap: 30, marginBottom: 36 }}>
         <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 170, lineHeight: 0.85, color: "transparent", WebkitTextStroke: `3px ${C.accent}` }}>04</div>
-        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 86, color: C.ink, letterSpacing: -1, lineHeight: 0.95 }}>Learns you</div>
+        <div style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 96, color: C.ink, letterSpacing: 0, lineHeight: 0.95 }}>Learns you</div>
       </PopScale>
       <div style={{ display: "flex", gap: 14, fontFamily: GROTESK, fontWeight: 700, fontSize: 56, color: C.ink, letterSpacing: -1, marginBottom: 60, flexWrap: "wrap" }}>
         <InlineWord at={rel(LR, cueFrame("every"))}>every</InlineWord>
@@ -373,14 +373,14 @@ export const SceneCTA: React.FC = () => {
         </Strike>
       </MaskUp>
       <div style={{ height: 30 }} />
-      <PopScale at={rel(CT, cueFrame("start"))} style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 98, letterSpacing: -1, color: C.ink, whiteSpace: "nowrap" }}>
+      <PopScale at={rel(CT, cueFrame("start"))} style={{ fontFamily: BLACK, fontWeight: 400, fontSize: 108, letterSpacing: 0, color: C.ink, whiteSpace: "nowrap" }}>
         Start working
       </PopScale>
       <BlurIn at={rel(CT, cueFrame("smarter", 2))} style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 156, ...gradientFill, lineHeight: 1.05 }}>
         smarter.
       </BlurIn>
       <div style={{ height: 50 }} />
-      <div style={{ display: "flex", gap: 12, fontFamily: DISPLAY, fontWeight: 600, fontSize: 42, color: C.muted, whiteSpace: "nowrap", flexWrap: "wrap", justifyContent: "center" }}>
+      <div style={{ display: "flex", gap: 14, fontFamily: BEBAS, fontWeight: 400, fontSize: 48, letterSpacing: 1, color: C.muted, whiteSpace: "nowrap", flexWrap: "wrap", justifyContent: "center" }}>
         <InlineWord at={rel(CT, cueFrame("The", 3))}>The</InlineWord>
         <InlineWord at={rel(CT, cueFrame("future"))}>future</InlineWord>
         <InlineWord at={rel(CT, cueFrame("isn't"))}>isn't</InlineWord>
@@ -391,7 +391,7 @@ export const SceneCTA: React.FC = () => {
       </MaskUp>
       <div
         style={{
-          marginTop: 46, fontFamily: DISPLAY, fontWeight: 800, fontSize: 40, letterSpacing: 1,
+          marginTop: 46, fontFamily: BEBAS, fontWeight: 400, fontSize: 44, letterSpacing: 3,
           color: "#F4F1EA", background: C.accent, borderRadius: 999, padding: "26px 60px",
           transform: `scale(${pop})`, opacity: pop,
           boxShadow: `0 20px 50px rgba(255,68,0,0.3)`,
