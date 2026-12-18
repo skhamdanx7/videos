@@ -2,6 +2,7 @@ import React from 'react';
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Brain, Code2, FlaskConical, Globe, Laptop, Search, Smartphone, Sparkles } from 'lucide-react';
 import brandKit from '../data/brandKit.json';
+import { cueLocalFrame, findCue, normalizeWord, sceneCues } from '../animSync';
 
 const SPRING_CFG = { damping: 200, mass: 0.9 };
 const ENTRANCE_FRAMES = 9;
@@ -21,15 +22,57 @@ const easeOut = (frame: number, from: number, to: number) =>
     easing: Easing.out(Easing.cubic),
   });
 
+type SceneProps = { props: any; sceneId?: string; startSec?: number };
+type AnimVariant =
+  | 'maskUp'
+  | 'maskLeft'
+  | 'blurIn'
+  | 'riseFade'
+  | 'slideRight'
+  | 'scaleIn'
+  | 'trackingIn'
+  | 'flipIn'
+  | 'waveIn'
+  | 'pop';
+
+const MASK_VARIANTS: AnimVariant[] = ['maskUp', 'maskLeft'];
+
 const HighlightHeadline: React.FC<{
   text: string;
   highlight?: string;
   fontSize?: number;
   startDelay?: number;
-}> = ({ text, highlight, fontSize = 86, startDelay = 0 }) => {
+  variant?: AnimVariant;
+  sceneId?: string;
+  startSec?: number;
+}> = ({ text, highlight, fontSize = 86, startDelay = 0, variant = 'maskUp', sceneId, startSec = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const words = text.split(' ');
+  const cues = sceneCues(sceneId);
+
+  let searchFrom = 0;
+  let prevDelay = startDelay;
+  const delays = words.map((w, i) => {
+    const norm = normalizeWord(w);
+    let found = -1;
+    for (let j = searchFrom; j < cues.length; j++) {
+      if (normalizeWord(cues[j].word) === norm) {
+        found = j;
+        break;
+      }
+    }
+    let d: number;
+    if (found >= 0) {
+      d = cueLocalFrame(cues[found], startSec, fps);
+      searchFrom = found + 1;
+    } else {
+      d = Math.max(startDelay + i * 2, prevDelay + 2);
+    }
+    prevDelay = d;
+    return Math.max(0, d);
+  });
+
   return (
     <div
       style={{
@@ -42,26 +85,78 @@ const HighlightHeadline: React.FC<{
       }}
     >
       {words.map((w, i) => {
-        const clean = w.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
-        const isMatch = highlight && clean === highlight.toLowerCase();
-        const wordP = enter(frame, fps, startDelay + i * 2, SPRING_CFG, 10);
+        const clean = normalizeWord(w);
+        const isMatch = highlight && clean === normalizeWord(highlight);
+        const isPop = variant === 'pop';
+        const wordP = enter(
+          frame,
+          fps,
+          delays[i],
+          isPop ? { damping: 14, mass: 0.8 } : SPRING_CFG,
+          isPop ? 12 : 10,
+        );
+        const isMask = MASK_VARIANTS.includes(variant);
+
+        let innerStyle: React.CSSProperties = { display: 'inline-block' };
+        switch (variant) {
+          case 'maskUp':
+            innerStyle.transform = `translateY(${interpolate(wordP, [0, 1], [112, 0])}%)`;
+            break;
+          case 'maskLeft':
+            innerStyle.transform = `translateX(${interpolate(wordP, [0, 1], [-110, 0])}%)`;
+            break;
+          case 'blurIn':
+            innerStyle.opacity = wordP;
+            innerStyle.filter = `blur(${interpolate(wordP, [0, 1], [10, 0])}px)`;
+            innerStyle.transform = `scale(${interpolate(wordP, [0, 1], [0.96, 1])})`;
+            break;
+          case 'riseFade':
+            innerStyle.opacity = wordP;
+            innerStyle.transform = `translateY(${interpolate(wordP, [0, 1], [18, 0])}px)`;
+            break;
+          case 'slideRight':
+            innerStyle.opacity = wordP;
+            innerStyle.transform = `translateX(${interpolate(wordP, [0, 1], [40, 0])}px)`;
+            break;
+          case 'scaleIn':
+            innerStyle.opacity = wordP;
+            innerStyle.transform = `scale(${interpolate(wordP, [0, 1], [1.25, 1])})`;
+            break;
+          case 'trackingIn':
+            innerStyle.opacity = wordP;
+            innerStyle.letterSpacing = `${interpolate(wordP, [0, 1], [0.3, 0])}em`;
+            break;
+          case 'flipIn':
+            innerStyle.opacity = wordP;
+            innerStyle.transform = `perspective(600px) rotateX(${interpolate(wordP, [0, 1], [45, 0])}deg)`;
+            innerStyle.transformOrigin = 'center bottom';
+            break;
+          case 'waveIn':
+            innerStyle.opacity = wordP;
+            innerStyle.transform = `translateY(${interpolate(wordP, [0, 1], [24, 0])}px) rotate(${interpolate(wordP, [0, 1], [8, 0])}deg)`;
+            break;
+          case 'pop':
+            innerStyle.opacity = Math.min(1, wordP);
+            innerStyle.transform = `scale(${interpolate(wordP, [0, 1], [0.5, 1])})`;
+            break;
+        }
+
         return (
           <span
             key={i}
             style={{
               display: 'inline-block',
-              overflow: 'hidden',
               verticalAlign: 'bottom',
               marginRight: '0.24em',
-              paddingBottom: '0.14em',
-              marginBottom: '-0.14em',
+              ...(isMask
+                ? { overflow: 'hidden', paddingBottom: '0.14em', marginBottom: '-0.14em' }
+                : {}),
             }}
           >
             <span
               style={{
-                display: 'inline-block',
+                ...innerStyle,
                 color: isMatch ? brandKit.colors.accent : brandKit.colors.textPrimary,
-                transform: `translateY(${interpolate(wordP, [0, 1], [112, 0])}%)`,
               }}
             >
               {w}
@@ -147,7 +242,7 @@ const CardShine: React.FC<{ frame: number; delay?: number }> = ({ frame, delay =
   );
 };
 
-export const HeroText: React.FC<{ props: any }> = ({ props }) => {
+export const HeroText: React.FC<SceneProps> = ({ props, sceneId, startSec }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p1 = enter(frame, fps);
@@ -157,7 +252,15 @@ export const HeroText: React.FC<{ props: any }> = ({ props }) => {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', width: '100%' }}>
       <Eyebrow progress={p1} text={props.eyebrow} />
-      <HighlightHeadline fontSize={94} highlight={props.highlightWord} text={props.headline} startDelay={4} />
+      <HighlightHeadline
+        fontSize={94}
+        highlight={props.highlightWord}
+        text={props.headline}
+        startDelay={4}
+        variant={props.anim}
+        sceneId={sceneId}
+        startSec={startSec}
+      />
       <div
         style={{
           width: 160 * barP,
@@ -186,7 +289,7 @@ export const HeroText: React.FC<{ props: any }> = ({ props }) => {
   );
 };
 
-export const QuoteCard: React.FC<{ props: any }> = ({ props }) => {
+export const QuoteCard: React.FC<SceneProps> = ({ props, sceneId, startSec }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const cardP = enter(frame, fps);
@@ -225,7 +328,15 @@ export const QuoteCard: React.FC<{ props: any }> = ({ props }) => {
         >
           “
         </div>
-        <HighlightHeadline fontSize={78} highlight={props.highlightWord} text={props.headline} startDelay={5} />
+        <HighlightHeadline
+          fontSize={78}
+          highlight={props.highlightWord}
+          text={props.headline}
+          startDelay={5}
+          variant={props.anim}
+          sceneId={sceneId}
+          startSec={startSec}
+        />
         {props.subtext && (
           <div
             style={{
@@ -245,21 +356,33 @@ export const QuoteCard: React.FC<{ props: any }> = ({ props }) => {
   );
 };
 
-export const IconCallout: React.FC<{ props: any }> = ({ props }) => {
+export const IconCallout: React.FC<SceneProps> = ({ props, sceneId, startSec }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const headP = enter(frame, fps);
+  const cues = sceneCues(sceneId);
+  const itemsPop = props.anim === 'waveIn';
 
   return (
     <div style={{ width: '100%' }}>
       <Eyebrow progress={headP} text={props.eyebrow} />
       <div style={{ marginBottom: 38 }}>
-        <HighlightHeadline fontSize={76} highlight={props.highlightWord} text={props.headline} startDelay={3} />
+        <HighlightHeadline
+          fontSize={76}
+          highlight={props.highlightWord}
+          text={props.headline}
+          startDelay={3}
+          variant={props.anim}
+          sceneId={sceneId}
+          startSec={startSec}
+        />
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
         {(props.items || []).map((item: any, idx: number) => {
           const itemDelays = [6, 9, 13, 17];
-          const itemP = enter(frame, fps, itemDelays[idx] ?? 17 + idx * 3);
+          const cue = findCue(cues, item.syncWord);
+          const delay = cue ? Math.max(0, cueLocalFrame(cue, startSec ?? 0, fps)) : itemDelays[idx] ?? 17 + idx * 3;
+          const itemP = enter(frame, fps, delay);
           const pulse = 1 + 0.06 * Math.sin((frame / fps) * 2.4 + idx * 1.2);
           return (
             <div
@@ -273,7 +396,9 @@ export const IconCallout: React.FC<{ props: any }> = ({ props }) => {
                 backgroundColor: brandKit.colors.cardSurface,
                 border: `1px solid ${brandKit.colors.cardBorder}`,
                 opacity: itemP,
-                transform: `translateX(${interpolate(itemP, [0, 1], [-20, 0])}px)`,
+                transform: itemsPop
+                  ? `scale(${interpolate(itemP, [0, 1], [0.85, 1])})`
+                  : `translateX(${interpolate(itemP, [0, 1], [-20, 0])}px)`,
               }}
             >
               <div
@@ -309,12 +434,15 @@ export const IconCallout: React.FC<{ props: any }> = ({ props }) => {
   );
 };
 
-export const StatCard: React.FC<{ props: any }> = ({ props }) => {
+export const StatCard: React.FC<SceneProps> = ({ props, sceneId, startSec }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = enter(frame, fps);
-  const countP = easeOut(frame, 4, 20);
-  const barP = easeOut(frame, 6, 22);
+  const cues = sceneCues(sceneId);
+  const countCue = findCue(cues, props.countSyncWord);
+  const countStart = countCue ? Math.max(0, cueLocalFrame(countCue, startSec ?? 0, fps)) : 4;
+  const countP = easeOut(frame, countStart, countStart + 16);
+  const barP = easeOut(frame, countStart + 2, countStart + 18);
 
   const statStart = (props.statStart ?? 0) as number;
   const statEnd = (props.statEnd ?? 1) as number;
@@ -362,7 +490,15 @@ export const StatCard: React.FC<{ props: any }> = ({ props }) => {
         >
           <div style={{ height: '100%', width: `${barP * 100}%`, backgroundColor: brandKit.colors.accent }} />
         </div>
-        <HighlightHeadline fontSize={64} highlight={props.highlightWord} text={props.headline} startDelay={8} />
+        <HighlightHeadline
+          fontSize={64}
+          highlight={props.highlightWord}
+          text={props.headline}
+          startDelay={8}
+          variant={props.anim}
+          sceneId={sceneId}
+          startSec={startSec}
+        />
         {props.subtext && (
           <div
             style={{
@@ -381,22 +517,35 @@ export const StatCard: React.FC<{ props: any }> = ({ props }) => {
   );
 };
 
-export const ComparisonCard: React.FC<{ props: any }> = ({ props }) => {
+export const ComparisonCard: React.FC<SceneProps> = ({ props, sceneId, startSec }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const headP = enter(frame, fps);
+  const cues = sceneCues(sceneId);
+  const rowsFromRight = props.anim === 'flipIn';
 
   return (
     <div style={{ width: '100%' }}>
       <Eyebrow progress={headP} text={props.eyebrow} />
       <div style={{ marginBottom: 34 }}>
-        <HighlightHeadline fontSize={74} highlight={props.highlightWord} text={props.headline} startDelay={3} />
+        <HighlightHeadline
+          fontSize={74}
+          highlight={props.highlightWord}
+          text={props.headline}
+          startDelay={3}
+          variant={props.anim}
+          sceneId={sceneId}
+          startSec={startSec}
+        />
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
         {(props.rows || []).map((row: any, idx: number) => {
           const isActive = Boolean(row.active);
           const rowDelays = [6, 10, 15];
-          const delay = rowDelays[idx] ?? 15 + idx * 3;
+          const cue = findCue(cues, row.syncWord);
+          const delay = cue
+            ? Math.max(0, cueLocalFrame(cue, startSec ?? 0, fps))
+            : rowDelays[idx] ?? 15 + idx * 3;
           const rp = isActive
             ? enter(frame, fps, delay, { damping: 14, mass: 0.8 }, 14)
             : enter(frame, fps, delay);
@@ -413,7 +562,7 @@ export const ComparisonCard: React.FC<{ props: any }> = ({ props }) => {
                   : `1px solid ${brandKit.colors.cardBorder}`,
                 boxShadow: isActive ? `0 0 ${26 + glow * 24}px rgba(245,158,11,${glow.toFixed(3)})` : 'none',
                 opacity: rp,
-                transform: `translateY(${interpolate(rp, [0, 1], [16, 0])}px) scale(${isActive ? interpolate(rp, [0, 1], [0.96, 1.02]) : 1})`,
+                transform: `translateY(${rowsFromRight ? 0 : interpolate(rp, [0, 1], [16, 0])}px) translateX(${rowsFromRight ? interpolate(rp, [0, 1], [24, 0]) : 0}px) scale(${isActive ? interpolate(rp, [0, 1], [0.96, 1.02]) : 1})`,
               }}
             >
               <div

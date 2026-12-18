@@ -2,775 +2,775 @@
   {
     "sceneId": "part_01",
     "word": "Google",
-    "start": 0.098,
-    "end": 0.471
+    "start": 0.1,
+    "end": 0.504
   },
   {
     "sceneId": "part_01",
     "word": "quietly",
-    "start": 0.471,
-    "end": 0.987
+    "start": 0.517,
+    "end": 0.998
   },
   {
     "sceneId": "part_01",
     "word": "built",
-    "start": 0.988,
-    "end": 1.3
+    "start": 1.011,
+    "end": 1.246
   },
   {
     "sceneId": "part_01",
     "word": "a",
-    "start": 1.36,
-    "end": 1.432
+    "start": 1.259,
+    "end": 1.311
   },
   {
     "sceneId": "part_01",
     "word": "powerhouse",
-    "start": 1.432,
-    "end": 2.213
+    "start": 1.324,
+    "end": 1.975
   },
   {
     "sceneId": "part_01",
     "word": "for",
-    "start": 2.322,
-    "end": 2.538
+    "start": 1.988,
+    "end": 2.092
   },
   {
     "sceneId": "part_01",
     "word": "the",
-    "start": 2.538,
-    "end": 2.646
+    "start": 2.105,
+    "end": 2.17
   },
   {
     "sceneId": "part_01",
     "word": "hardest",
-    "start": 2.646,
-    "end": 3.103
+    "start": 2.183,
+    "end": 2.6
   },
   {
     "sceneId": "part_01",
     "word": "problems",
-    "start": 3.103,
-    "end": 3.704
+    "start": 2.613,
+    "end": 3.251
   },
   {
     "sceneId": "part_01",
     "word": "Meet",
-    "start": 4.543,
-    "end": 4.82
+    "start": 3.631,
+    "end": 3.891
   },
   {
     "sceneId": "part_01",
     "word": "Gemini",
-    "start": 4.88,
-    "end": 5.337
+    "start": 3.904,
+    "end": 4.308
   },
   {
     "sceneId": "part_01",
     "word": "4",
-    "start": 5.337,
-    "end": 5.649
+    "start": 4.321,
+    "end": 4.49
   },
   {
     "sceneId": "part_01",
     "word": "Carbon",
-    "start": 5.661,
-    "end": 6.142
+    "start": 4.503,
+    "end": 4.92
   },
   {
     "sceneId": "part_02",
     "word": "Inside",
-    "start": 7.326,
-    "end": 7.783
+    "start": 5.624,
+    "end": 6.106
   },
   {
     "sceneId": "part_02",
     "word": "the",
-    "start": 7.783,
-    "end": 7.939
+    "start": 6.119,
+    "end": 6.184
   },
   {
     "sceneId": "part_02",
     "word": "Gemini",
-    "start": 7.939,
-    "end": 8.432
+    "start": 6.197,
+    "end": 6.679
   },
   {
     "sceneId": "part_02",
     "word": "app",
-    "start": 8.444,
-    "end": 8.744
+    "start": 6.692,
+    "end": 6.952
   },
   {
     "sceneId": "part_02",
     "word": "it",
-    "start": 8.937,
-    "end": 9.093
+    "start": 7.239,
+    "end": 7.33
   },
   {
     "sceneId": "part_02",
     "word": "carries",
-    "start": 9.117,
-    "end": 9.61
+    "start": 7.343,
+    "end": 7.72
   },
   {
     "sceneId": "part_02",
     "word": "one",
-    "start": 9.622,
-    "end": 9.922
+    "start": 7.733,
+    "end": 7.968
   },
   {
     "sceneId": "part_02",
     "word": "bold",
-    "start": 9.934,
-    "end": 10.295
+    "start": 7.981,
+    "end": 8.306
   },
   {
     "sceneId": "part_02",
     "word": "label",
-    "start": 10.319,
-    "end": 10.812
+    "start": 8.319,
+    "end": 8.658
   },
   {
     "sceneId": "part_02",
     "word": "Most",
-    "start": 10.992,
-    "end": 11.352
+    "start": 8.983,
+    "end": 9.205
   },
   {
     "sceneId": "part_02",
     "word": "complex",
-    "start": 11.353,
-    "end": 11.893
+    "start": 9.218,
+    "end": 9.634
   },
   {
     "sceneId": "part_02",
     "word": "work",
-    "start": 11.893,
-    "end": 12.29
+    "start": 9.647,
+    "end": 10.012
   },
   {
     "sceneId": "part_03",
     "word": "It",
-    "start": 13.498,
-    "end": 13.63
+    "start": 10.716,
+    "end": 10.911
   },
   {
     "sceneId": "part_03",
     "word": "targets",
-    "start": 13.702,
-    "end": 14.219
+    "start": 10.924,
+    "end": 11.276
   },
   {
     "sceneId": "part_03",
     "word": "software",
-    "start": 14.267,
-    "end": 14.892
+    "start": 11.289,
+    "end": 11.771
   },
   {
     "sceneId": "part_03",
     "word": "engineering",
-    "start": 14.976,
-    "end": 15.613
+    "start": 11.784,
+    "end": 12.344
   },
   {
     "sceneId": "part_03",
     "word": "deep",
-    "start": 15.866,
-    "end": 16.166
+    "start": 12.643,
+    "end": 12.864
   },
   {
     "sceneId": "part_03",
     "word": "research",
-    "start": 16.178,
-    "end": 16.719
+    "start": 12.877,
+    "end": 13.424
   },
   {
     "sceneId": "part_03",
     "word": "science",
-    "start": 17.032,
-    "end": 17.549
+    "start": 13.789,
+    "end": 14.388
   },
   {
     "sceneId": "part_03",
     "word": "math",
-    "start": 17.729,
-    "end": 18.113
+    "start": 14.557,
+    "end": 15.0
   },
   {
     "sceneId": "part_03",
     "word": "and",
-    "start": 18.366,
-    "end": 18.57
+    "start": 15.234,
+    "end": 15.338
   },
   {
     "sceneId": "part_03",
     "word": "high-stakes",
-    "start": 18.57,
-    "end": 19.159
+    "start": 15.351,
+    "end": 15.911
   },
   {
     "sceneId": "part_03",
     "word": "reasoning",
-    "start": 19.183,
-    "end": 19.7
+    "start": 15.924,
+    "end": 16.367
   },
   {
     "sceneId": "part_04",
     "word": "Instead",
-    "start": 20.87,
-    "end": 21.255
+    "start": 17.08,
+    "end": 17.523
   },
   {
     "sceneId": "part_04",
     "word": "of",
-    "start": 21.255,
-    "end": 21.471
+    "start": 17.536,
+    "end": 17.614
   },
   {
     "sceneId": "part_04",
     "word": "quick",
-    "start": 21.471,
-    "end": 21.723
+    "start": 17.627,
+    "end": 17.874
   },
   {
     "sceneId": "part_04",
     "word": "surface",
-    "start": 21.723,
-    "end": 22.216
+    "start": 17.887,
+    "end": 18.304
   },
   {
     "sceneId": "part_04",
     "word": "answers",
-    "start": 22.276,
-    "end": 22.865
+    "start": 18.317,
+    "end": 18.851
   },
   {
     "sceneId": "part_04",
     "word": "it",
-    "start": 23.142,
-    "end": 23.274
+    "start": 18.968,
+    "end": 19.059
   },
   {
     "sceneId": "part_04",
     "word": "plans",
-    "start": 23.31,
-    "end": 23.779
+    "start": 19.072,
+    "end": 19.463
   },
   {
     "sceneId": "part_04",
     "word": "and",
-    "start": 23.875,
-    "end": 24.103
+    "start": 19.476,
+    "end": 19.606
   },
   {
     "sceneId": "part_04",
     "word": "reasons",
-    "start": 24.103,
-    "end": 24.584
+    "start": 19.619,
+    "end": 20.088
   },
   {
     "sceneId": "part_04",
     "word": "through",
-    "start": 24.704,
-    "end": 24.945
+    "start": 20.101,
+    "end": 20.244
   },
   {
     "sceneId": "part_04",
     "word": "multi-step",
-    "start": 24.969,
-    "end": 25.558
+    "start": 20.257,
+    "end": 20.908
   },
   {
     "sceneId": "part_04",
     "word": "workflows",
-    "start": 25.558,
-    "end": 26.339
+    "start": 20.921,
+    "end": 21.598
   },
   {
     "sceneId": "part_05",
     "word": "You",
-    "start": 27.498,
-    "end": 27.606
+    "start": 22.316,
+    "end": 22.511
   },
   {
     "sceneId": "part_05",
     "word": "can",
-    "start": 27.654,
-    "end": 27.943
+    "start": 22.524,
+    "end": 22.642
   },
   {
     "sceneId": "part_05",
     "word": "even",
-    "start": 28.015,
-    "end": 28.375
+    "start": 22.655,
+    "end": 22.876
   },
   {
     "sceneId": "part_05",
     "word": "dial",
-    "start": 28.376,
-    "end": 28.76
+    "start": 22.889,
+    "end": 23.267
   },
   {
     "sceneId": "part_05",
     "word": "how",
-    "start": 28.76,
-    "end": 29.012
+    "start": 23.28,
+    "end": 23.41
   },
   {
     "sceneId": "part_05",
     "word": "hard",
-    "start": 29.013,
-    "end": 29.385
+    "start": 23.423,
+    "end": 23.722
   },
   {
     "sceneId": "part_05",
     "word": "it",
-    "start": 29.397,
-    "end": 29.541
+    "start": 23.735,
+    "end": 23.826
   },
   {
     "sceneId": "part_05",
     "word": "thinks",
-    "start": 29.541,
-    "end": 29.938
+    "start": 23.839,
+    "end": 24.113
   },
   {
     "sceneId": "part_05",
     "word": "using",
-    "start": 29.938,
-    "end": 30.347
+    "start": 24.126,
+    "end": 24.386
   },
   {
     "sceneId": "part_05",
     "word": "the",
-    "start": 30.347,
-    "end": 30.467
+    "start": 24.399,
+    "end": 24.503
   },
   {
     "sceneId": "part_05",
     "word": "built-in",
-    "start": 30.467,
-    "end": 30.948
+    "start": 24.517,
+    "end": 24.842
   },
   {
     "sceneId": "part_05",
     "word": "Thinking",
-    "start": 30.948,
-    "end": 31.38
+    "start": 24.855,
+    "end": 25.272
   },
   {
     "sceneId": "part_05",
     "word": "level",
-    "start": 31.38,
-    "end": 31.705
+    "start": 25.285,
+    "end": 25.519
   },
   {
     "sceneId": "part_05",
     "word": "menu",
-    "start": 31.705,
-    "end": 32.089
+    "start": 25.532,
+    "end": 25.949
   },
   {
     "sceneId": "part_06",
     "word": "Use",
-    "start": 33.286,
-    "end": 33.587
+    "start": 26.664,
+    "end": 26.911
   },
   {
     "sceneId": "part_06",
     "word": "it",
-    "start": 33.587,
-    "end": 33.731
+    "start": 26.924,
+    "end": 27.003
   },
   {
     "sceneId": "part_06",
     "word": "in",
-    "start": 33.803,
-    "end": 33.947
+    "start": 27.016,
+    "end": 27.12
   },
   {
     "sceneId": "part_06",
     "word": "conversational",
-    "start": 33.971,
-    "end": 34.837
+    "start": 27.133,
+    "end": 27.94
   },
   {
     "sceneId": "part_06",
     "word": "Chat",
-    "start": 34.837,
-    "end": 35.149
+    "start": 27.953,
+    "end": 28.227
   },
   {
     "sceneId": "part_06",
     "word": "mode",
-    "start": 35.149,
-    "end": 35.534
+    "start": 28.24,
+    "end": 28.526
   },
   {
     "sceneId": "part_06",
     "word": "or",
-    "start": 35.882,
-    "end": 36.063
+    "start": 28.943,
+    "end": 29.034
   },
   {
     "sceneId": "part_06",
     "word": "unleash",
-    "start": 36.159,
-    "end": 36.627
+    "start": 29.047,
+    "end": 29.411
   },
   {
     "sceneId": "part_06",
     "word": "it",
-    "start": 36.687,
-    "end": 36.844
+    "start": 29.424,
+    "end": 29.516
   },
   {
     "sceneId": "part_06",
     "word": "inside",
-    "start": 36.916,
-    "end": 37.409
+    "start": 29.529,
+    "end": 30.049
   },
   {
     "sceneId": "part_06",
     "word": "autonomous",
-    "start": 37.493,
-    "end": 38.142
+    "start": 30.062,
+    "end": 30.7
   },
   {
     "sceneId": "part_06",
     "word": "Task",
-    "start": 38.154,
-    "end": 38.466
+    "start": 30.713,
+    "end": 31.052
   },
   {
     "sceneId": "part_06",
     "word": "mode",
-    "start": 38.466,
-    "end": 38.827
+    "start": 31.065,
+    "end": 31.404
   },
   {
     "sceneId": "part_07",
     "word": "In",
-    "start": 40.01,
-    "end": 40.106
+    "start": 32.116,
+    "end": 32.285
   },
   {
     "sceneId": "part_07",
     "word": "the",
-    "start": 40.118,
-    "end": 40.214
+    "start": 32.298,
+    "end": 32.363
   },
   {
     "sceneId": "part_07",
     "word": "Gemini",
-    "start": 40.214,
-    "end": 40.695
+    "start": 32.376,
+    "end": 32.806
   },
   {
     "sceneId": "part_07",
     "word": "4",
-    "start": 40.695,
-    "end": 41.02
+    "start": 32.819,
+    "end": 33.04
   },
   {
     "sceneId": "part_07",
     "word": "family",
-    "start": 41.02,
-    "end": 41.549
+    "start": 33.054,
+    "end": 33.587
   },
   {
     "sceneId": "part_07",
     "word": "Google",
-    "start": 41.873,
-    "end": 42.258
+    "start": 33.692,
+    "end": 34.03
   },
   {
     "sceneId": "part_07",
     "word": "splits",
-    "start": 42.258,
-    "end": 42.666
+    "start": 34.043,
+    "end": 34.395
   },
   {
     "sceneId": "part_07",
     "word": "performance",
-    "start": 42.69,
-    "end": 43.375
+    "start": 34.408,
+    "end": 35.02
   },
   {
     "sceneId": "part_07",
     "word": "across",
-    "start": 43.448,
-    "end": 43.904
+    "start": 35.033,
+    "end": 35.501
   },
   {
     "sceneId": "part_07",
     "word": "three",
-    "start": 43.964,
-    "end": 44.229
+    "start": 35.514,
+    "end": 35.814
   },
   {
     "sceneId": "part_07",
     "word": "clear",
-    "start": 44.253,
-    "end": 44.589
+    "start": 35.827,
+    "end": 36.087
   },
   {
     "sceneId": "part_07",
     "word": "tiers",
-    "start": 44.589,
-    "end": 45.094
+    "start": 36.1,
+    "end": 36.595
   },
   {
     "sceneId": "part_08",
     "word": "Hydrogen",
-    "start": 46.254,
-    "end": 46.819
+    "start": 37.304,
+    "end": 37.812
   },
   {
     "sceneId": "part_08",
     "word": "handles",
-    "start": 46.819,
-    "end": 47.348
+    "start": 37.825,
+    "end": 38.307
   },
   {
     "sceneId": "part_08",
     "word": "everyday",
-    "start": 47.42,
-    "end": 47.889
+    "start": 38.346,
+    "end": 38.71
   },
   {
     "sceneId": "part_08",
     "word": "speed",
-    "start": 47.889,
-    "end": 48.321
+    "start": 38.723,
+    "end": 39.153
   },
   {
     "sceneId": "part_08",
     "word": "Argon",
-    "start": 48.682,
-    "end": 49.139
+    "start": 39.583,
+    "end": 39.934
   },
   {
     "sceneId": "part_08",
     "word": "handles",
-    "start": 49.139,
-    "end": 49.631
+    "start": 39.947,
+    "end": 40.364
   },
   {
     "sceneId": "part_08",
     "word": "complex",
-    "start": 49.643,
-    "end": 50.136
+    "start": 40.377,
+    "end": 40.82
   },
   {
     "sceneId": "part_08",
     "word": "tasks",
-    "start": 50.148,
-    "end": 50.665
+    "start": 40.833,
+    "end": 41.393
   },
   {
     "sceneId": "part_08",
     "word": "and",
-    "start": 51.014,
-    "end": 51.23
+    "start": 41.653,
+    "end": 41.783
   },
   {
     "sceneId": "part_08",
     "word": "Carbon",
-    "start": 51.242,
-    "end": 51.735
+    "start": 41.796,
+    "end": 42.2
   },
   {
     "sceneId": "part_08",
     "word": "leads",
-    "start": 51.735,
-    "end": 52.083
+    "start": 42.213,
+    "end": 42.447
   },
   {
     "sceneId": "part_08",
     "word": "the",
-    "start": 52.083,
-    "end": 52.216
+    "start": 42.46,
+    "end": 42.525
   },
   {
     "sceneId": "part_08",
     "word": "frontier",
-    "start": 52.216,
-    "end": 52.768
+    "start": 42.538,
+    "end": 43.163
   },
   {
     "sceneId": "part_09",
     "word": "It",
-    "start": 53.938,
-    "end": 54.01
+    "start": 43.884,
+    "end": 44.079
   },
   {
     "sceneId": "part_09",
     "word": "is",
-    "start": 54.034,
-    "end": 54.202
+    "start": 44.092,
+    "end": 44.196
   },
   {
     "sceneId": "part_09",
     "word": "exclusive",
-    "start": 54.287,
-    "end": 54.984
+    "start": 44.21,
+    "end": 44.782
   },
   {
     "sceneId": "part_09",
     "word": "to",
-    "start": 54.984,
-    "end": 55.092
+    "start": 44.795,
+    "end": 44.9
   },
   {
     "sceneId": "part_09",
     "word": "Google",
-    "start": 55.092,
-    "end": 55.513
+    "start": 44.913,
+    "end": 45.303
   },
   {
     "sceneId": "part_09",
     "word": "AI",
-    "start": 55.573,
-    "end": 55.909
+    "start": 45.316,
+    "end": 45.681
   },
   {
     "sceneId": "part_09",
     "word": "Ultra",
-    "start": 55.957,
-    "end": 56.33
+    "start": 45.707,
+    "end": 46.098
   },
   {
     "sceneId": "part_09",
     "word": "across",
-    "start": 56.402,
-    "end": 56.835
+    "start": 46.111,
+    "end": 46.527
   },
   {
     "sceneId": "part_09",
     "word": "Web",
-    "start": 56.835,
-    "end": 57.147
+    "start": 46.54,
+    "end": 46.853
   },
   {
     "sceneId": "part_09",
     "word": "Android",
-    "start": 57.352,
-    "end": 57.856
+    "start": 47.256,
+    "end": 47.751
   },
   {
     "sceneId": "part_09",
     "word": "iOS",
-    "start": 58.013,
-    "end": 58.541
+    "start": 48.129,
+    "end": 48.806
   },
   {
     "sceneId": "part_09",
     "word": "and",
-    "start": 58.734,
-    "end": 58.938
+    "start": 49.027,
+    "end": 49.157
   },
   {
     "sceneId": "part_09",
     "word": "macOS",
-    "start": 58.938,
-    "end": 59.479
+    "start": 49.17,
+    "end": 49.717
   },
   {
     "sceneId": "part_09",
     "word": "Desktop",
-    "start": 59.491,
-    "end": 60.116
+    "start": 49.73,
+    "end": 50.316
   },
   {
     "sceneId": "part_10",
     "word": "If",
-    "start": 61.286,
-    "end": 61.454
+    "start": 51.016,
+    "end": 51.198
   },
   {
     "sceneId": "part_10",
     "word": "you",
-    "start": 61.454,
-    "end": 61.562
+    "start": 51.211,
+    "end": 51.289
   },
   {
     "sceneId": "part_10",
     "word": "build",
-    "start": 61.575,
-    "end": 61.875
+    "start": 51.302,
+    "end": 51.576
   },
   {
     "sceneId": "part_10",
     "word": "complex",
-    "start": 61.875,
-    "end": 62.404
+    "start": 51.589,
+    "end": 52.032
   },
   {
     "sceneId": "part_10",
     "word": "systems",
-    "start": 62.44,
-    "end": 62.981
+    "start": 52.045,
+    "end": 52.605
   },
   {
     "sceneId": "part_10",
     "word": "this",
-    "start": 63.197,
-    "end": 63.437
+    "start": 52.839,
+    "end": 52.995
   },
   {
     "sceneId": "part_10",
     "word": "is",
-    "start": 63.437,
-    "end": 63.558
+    "start": 53.008,
+    "end": 53.099
   },
   {
     "sceneId": "part_10",
     "word": "the",
-    "start": 63.558,
-    "end": 63.678
+    "start": 53.112,
+    "end": 53.204
   },
   {
     "sceneId": "part_10",
     "word": "tier",
-    "start": 63.678,
-    "end": 64.026
+    "start": 53.217,
+    "end": 53.438
   },
   {
     "sceneId": "part_10",
     "word": "to",
-    "start": 64.026,
-    "end": 64.171
+    "start": 53.451,
+    "end": 53.555
   },
   {
     "sceneId": "part_10",
     "word": "watch",
-    "start": 64.171,
-    "end": 64.579
+    "start": 53.568,
+    "end": 54.102
   },
   {
     "sceneId": "part_10",
     "word": "Drop",
-    "start": 65.431,
-    "end": 65.731
+    "start": 54.482,
+    "end": 54.768
   },
   {
     "sceneId": "part_10",
     "word": "your",
-    "start": 65.731,
-    "end": 66.008
+    "start": 54.781,
+    "end": 54.898
   },
   {
     "sceneId": "part_10",
     "word": "thoughts",
-    "start": 66.008,
-    "end": 66.404
+    "start": 54.911,
+    "end": 55.146
   },
   {
     "sceneId": "part_10",
     "word": "below",
-    "start": 66.404,
-    "end": 66.789
+    "start": 55.159,
+    "end": 55.536
   }
 ]

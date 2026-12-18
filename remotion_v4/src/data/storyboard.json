@@ -3,8 +3,8 @@
     "title": "Gemini 4 Carbon",
     "slug": "gemini-4-carbon-short",
     "fps": 30,
-    "durationInSeconds": 68.24,
-    "voice": "en-IN-PrabhatNeural",
+    "durationInSeconds": 56.48,
+    "voice": "en-US-AndrewNeural",
     "audio": {
       "voiceoverFile": "audio/voiceover.mp3",
       "bgMusicFile": "audio/ambient_pad.mp3",
@@ -16,35 +16,37 @@
     {
       "id": "part_01",
       "startSec": 0.0,
-      "endSec": 7.228,
+      "endSec": 5.524,
       "component": "HeroText",
       "sfx": "whoosh_soft",
       "props": {
         "eyebrow": "FRONTIER REASONING",
         "headline": "Meet Gemini 4 Carbon",
         "highlightWord": "Carbon",
-        "subtext": "Google's flagship model for the hardest work."
+        "subtext": "Google's flagship model for the hardest work.",
+        "anim": "maskUp"
       },
       "captionText": "Google quietly built a powerhouse for the hardest problems. Meet Gemini 4 Carbon."
     },
     {
       "id": "part_02",
-      "startSec": 7.228,
-      "endSec": 13.4,
+      "startSec": 5.524,
+      "endSec": 10.616,
       "component": "QuoteCard",
       "sfx": "pop_subtle",
       "props": {
         "eyebrow": "MODEL PICKER LABEL",
         "headline": "Most Complex Work",
         "highlightWord": "Complex",
-        "subtext": "Not an everyday chatbot. A deep reasoning engine built for multi-step workflows."
+        "subtext": "Not an everyday chatbot. A deep reasoning engine built for multi-step workflows.",
+        "anim": "blurIn"
       },
       "captionText": "Inside the Gemini app, it carries one bold label: Most complex work."
     },
     {
       "id": "part_03",
-      "startSec": 13.4,
-      "endSec": 20.772,
+      "startSec": 10.616,
+      "endSec": 16.98,
       "component": "IconCallout",
       "sfx": "chime_gold",
       "props": {
@@ -54,28 +56,33 @@
         "items": [
           {
             "icon": "code",
-            "label": "Software Engineering"
+            "label": "Software Engineering",
+            "syncWord": "software"
           },
           {
             "icon": "search",
-            "label": "Deep Research"
+            "label": "Deep Research",
+            "syncWord": "research"
           },
           {
             "icon": "flask",
-            "label": "Math & Science Analysis"
+            "label": "Math & Science Analysis",
+            "syncWord": "math"
           },
           {
             "icon": "brain",
-            "label": "Complex Problem Solving"
+            "label": "Complex Problem Solving",
+            "syncWord": "reasoning"
           }
-        ]
+        ],
+        "anim": "maskLeft"
       },
       "captionText": "It targets software engineering, deep research, science, math, and high-stakes reasoning."
     },
     {
       "id": "part_04",
-      "startSec": 20.772,
-      "endSec": 27.4,
+      "startSec": 16.98,
+      "endSec": 22.216,
       "component": "StatCard",
       "sfx": "counter_tick",
       "props": {
@@ -86,28 +93,31 @@
         "statEnd": 4,
         "statDecimals": 0,
         "statSuffix": "x",
-        "subtext": "Engineered across 4 flagship technical disciplines."
+        "subtext": "Engineered across 4 flagship technical disciplines.",
+        "anim": "riseFade",
+        "countSyncWord": "multi-step"
       },
       "captionText": "Instead of quick surface answers, it plans and reasons through multi-step workflows."
     },
     {
       "id": "part_05",
-      "startSec": 27.4,
-      "endSec": 33.188,
+      "startSec": 22.216,
+      "endSec": 26.564,
       "component": "HeroText",
       "sfx": "whoosh_soft",
       "props": {
         "eyebrow": "PRECISION CONTROL",
         "headline": "Tune Thinking Depth",
         "highlightWord": "Thinking",
-        "subtext": "Adjust reasoning effort right from the Thinking level menu."
+        "subtext": "Adjust reasoning effort right from the Thinking level menu.",
+        "anim": "slideRight"
       },
       "captionText": "You can even dial how hard it thinks using the built-in Thinking level menu."
     },
     {
       "id": "part_06",
-      "startSec": 33.188,
-      "endSec": 39.912,
+      "startSec": 26.564,
+      "endSec": 32.016,
       "component": "ComparisonCard",
       "sfx": "pop_subtle",
       "props": {
@@ -119,22 +129,25 @@
             "badge": "CHAT MODE",
             "title": "Conversational Partner",
             "desc": "Interactive deep analysis & iteration",
-            "active": false
+            "active": false,
+            "syncWord": "chat"
           },
           {
             "badge": "TASK MODE",
             "title": "Autonomous Execution",
             "desc": "Runs demanding multi-step workflows",
-            "active": true
+            "active": true,
+            "syncWord": "task"
           }
-        ]
+        ],
+        "anim": "scaleIn"
       },
       "captionText": "Use it in conversational Chat mode, or unleash it inside autonomous Task mode."
     },
     {
       "id": "part_07",
-      "startSec": 39.912,
-      "endSec": 46.156,
+      "startSec": 32.016,
+      "endSec": 37.204,
       "component": "StatCard",
       "sfx": "counter_tick",
       "props": {
@@ -145,14 +158,16 @@
         "statEnd": 3,
         "statDecimals": 0,
         "statSuffix": "",
-        "subtext": "Hydrogen, Argon, and Carbon at the very top."
+        "subtext": "Hydrogen, Argon, and Carbon at the very top.",
+        "anim": "trackingIn",
+        "countSyncWord": "three"
       },
       "captionText": "In the Gemini 4 family, Google splits performance across three clear tiers."
     },
     {
       "id": "part_08",
-      "startSec": 46.156,
-      "endSec": 53.84,
+      "startSec": 37.204,
+      "endSec": 43.784,
       "component": "ComparisonCard",
       "sfx": "chime_gold",
       "props": {
@@ -164,28 +179,32 @@
             "badge": "4 HYDROGEN",
             "title": "Everyday Speed",
             "desc": "Free, Plus, Pro & Ultra",
-            "active": false
+            "active": false,
+            "syncWord": "hydrogen"
           },
           {
             "badge": "4 ARGON",
             "title": "Complex Tasks",
             "desc": "Google AI Pro & Ultra",
-            "active": false
+            "active": false,
+            "syncWord": "argon"
           },
           {
             "badge": "4 CARBON",
             "title": "Frontier Reasoning",
             "desc": "Exclusive to Google AI Ultra",
-            "active": true
+            "active": true,
+            "syncWord": "carbon"
           }
-        ]
+        ],
+        "anim": "flipIn"
       },
       "captionText": "Hydrogen handles everyday speed, Argon handles complex tasks, and Carbon leads the frontier."
     },
     {
       "id": "part_09",
-      "startSec": 53.84,
-      "endSec": 61.188,
+      "startSec": 43.784,
+      "endSec": 50.916,
       "component": "IconCallout",
       "sfx": "pop_subtle",
       "props": {
@@ -195,31 +214,36 @@
         "items": [
           {
             "icon": "globe",
-            "label": "Web App"
+            "label": "Web App",
+            "syncWord": "web"
           },
           {
             "icon": "smartphone",
-            "label": "Android & iOS"
+            "label": "Android & iOS",
+            "syncWord": "android"
           },
           {
             "icon": "laptop",
-            "label": "macOS Desktop"
+            "label": "macOS Desktop",
+            "syncWord": "macos"
           }
-        ]
+        ],
+        "anim": "waveIn"
       },
       "captionText": "It is exclusive to Google AI Ultra across Web, Android, iOS, and macOS Desktop."
     },
     {
       "id": "part_10",
-      "startSec": 61.188,
-      "endSec": 68.242,
+      "startSec": 50.916,
+      "endSec": 56.482,
       "component": "HeroText",
       "sfx": "chime_gold",
       "props": {
         "eyebrow": "THE VERDICT",
         "headline": "Built For Builders",
         "highlightWord": "Builders",
-        "subtext": "Would you put Carbon to work on your next project?"
+        "subtext": "Would you put Carbon to work on your next project?",
+        "anim": "pop"
       },
       "captionText": "If you build complex systems, this is the tier to watch. Drop your thoughts below."
     }

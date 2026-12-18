@@ -77,13 +77,14 @@ const SceneWrapper: React.FC<{ durationInFrames: number; children: React.ReactNo
 };
 
 const renderSceneComponent = (scene: any) => {
+  const shared = { sceneId: scene.id as string, startSec: scene.startSec as number };
   switch (scene.component) {
-    case 'HeroText': return <HeroText props={scene.props} />;
-    case 'QuoteCard': return <QuoteCard props={scene.props} />;
-    case 'IconCallout': return <IconCallout props={scene.props} />;
-    case 'StatCard': return <StatCard props={scene.props} />;
-    case 'ComparisonCard': return <ComparisonCard props={scene.props} />;
-    default: return <HeroText props={scene.props} />;
+    case 'HeroText': return <HeroText props={scene.props} {...shared} />;
+    case 'QuoteCard': return <QuoteCard props={scene.props} {...shared} />;
+    case 'IconCallout': return <IconCallout props={scene.props} {...shared} />;
+    case 'StatCard': return <StatCard props={scene.props} {...shared} />;
+    case 'ComparisonCard': return <ComparisonCard props={scene.props} {...shared} />;
+    default: return <HeroText props={scene.props} {...shared} />;
   }
 };
 

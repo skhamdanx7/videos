@@ -31,9 +31,9 @@ def get_duration(path: Path) -> float:
 async def synth_scene(text: str, voice: str, out_mp3: Path):
     words = []
     try:
-        comm = edge_tts.Communicate(text, voice, rate="+4%", boundary="WordBoundary")
+        comm = edge_tts.Communicate(text, voice, rate="-4%", boundary="WordBoundary")
     except TypeError:
-        comm = edge_tts.Communicate(text, voice, rate="+4%")
+        comm = edge_tts.Communicate(text, voice, rate="-4%")
 
     with open(out_mp3, "wb") as f:
         async for chunk in comm.stream():
