@@ -18,8 +18,9 @@ export const C = {
 
 export const DISPLAY = "'Inter', sans-serif";
 export const SERIF = "'Instrument Serif', Georgia, serif";
-export const GROTESK = "'Space Grotesk', 'Inter', sans-serif";
-export const BLACK = "'Archivo Black', 'Inter', sans-serif";
+export const GROTESK = "'Anton', 'Inter', sans-serif";
+export const BLACK = "'Anton', 'Inter', sans-serif";
+export const BEBAS = "'Bebas Neue', 'Inter', sans-serif";
 export const GRAD = "linear-gradient(92deg, #FF4400 5%, #FF7A00 55%, #FFB800 100%)";
 
 export const gradientFill: React.CSSProperties = {
