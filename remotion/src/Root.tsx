@@ -20,6 +20,14 @@ const FONTS = `
   font-style: italic;
 }
 @font-face {
+  font-family: 'Anton';
+  src: url('${staticFile("fonts/Anton.ttf")}') format('truetype');
+}
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('${staticFile("fonts/BebasNeue.ttf")}') format('truetype');
+}
+@font-face {
   font-family: 'Space Grotesk';
   src: url('${staticFile("fonts/SpaceGrotesk.ttf")}') format('truetype');
   font-weight: 300 700;
@@ -33,7 +41,7 @@ const FONTS = `
   src: url('${staticFile("fonts/JetBrainsMono-Regular.ttf")}') format('truetype');
   font-weight: 400;
 }
-:root { --sans: 'Inter', sans-serif; --mono: 'JetBrains Mono', monospace; }
+:root { --sans: 'Inter', sans-serif; --mono: 'JetBrains Mono', monospace; --bebas: 'Bebas Neue', sans-serif; }
 `;
 
 const SceneSlot: React.FC<{
