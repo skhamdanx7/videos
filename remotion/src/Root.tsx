@@ -14,16 +14,17 @@ const FONTS = `
   font-style: normal;
 }
 @font-face {
+  font-family: 'Instrument Serif';
+  src: url('${staticFile("fonts/InstrumentSerif-Italic.ttf")}') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
   font-family: 'JetBrains Mono';
   src: url('${staticFile("fonts/JetBrainsMono-Regular.ttf")}') format('truetype');
   font-weight: 400;
 }
-@font-face {
-  font-family: 'JetBrains Mono';
-  src: url('${staticFile("fonts/JetBrainsMono-Bold.ttf")}') format('truetype');
-  font-weight: 700;
-}
-:root { --mono: 'JetBrains Mono', monospace; }
+:root { --sans: 'Inter', sans-serif; --mono: 'JetBrains Mono', monospace; }
 `;
 
 const SceneSlot: React.FC<{
