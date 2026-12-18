@@ -20,6 +20,15 @@ const FONTS = `
   font-style: italic;
 }
 @font-face {
+  font-family: 'Space Grotesk';
+  src: url('${staticFile("fonts/SpaceGrotesk.ttf")}') format('truetype');
+  font-weight: 300 700;
+}
+@font-face {
+  font-family: 'Archivo Black';
+  src: url('${staticFile("fonts/ArchivoBlack.ttf")}') format('truetype');
+}
+@font-face {
   font-family: 'JetBrains Mono';
   src: url('${staticFile("fonts/JetBrainsMono-Regular.ttf")}') format('truetype');
   font-weight: 400;
