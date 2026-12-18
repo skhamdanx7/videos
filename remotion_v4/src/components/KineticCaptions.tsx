@@ -1,5 +1,6 @@
 import React from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
+import { interpolate, spring } from 'remotion';
 import brandKit from '../data/brandKit.json';
 import wordTimings from '../data/wordTimings.json';
 
@@ -27,6 +28,13 @@ export const KineticCaptions: React.FC = () => {
 
   const chunkStart = Math.floor(activeIdx / CHUNK_SIZE) * CHUNK_SIZE;
   const visible = words.slice(chunkStart, chunkStart + CHUNK_SIZE);
+  const chunkWord = words[chunkStart];
+  const chunkIn = spring({
+    frame: Math.max(0, (now - chunkWord.start) * fps),
+    fps,
+    config: { damping: 200, mass: 0.9 },
+    durationInFrames: 4,
+  });
 
   return (
     <div
@@ -51,11 +59,21 @@ export const KineticCaptions: React.FC = () => {
           justifyContent: 'center',
           gap: '10px 14px',
           boxShadow: '0 14px 40px rgba(0,0,0,0.55)',
+          opacity: chunkIn,
+          transform: `translateY(${interpolate(chunkIn, [0, 1], [8, 0])}px)`,
         }}
       >
         {visible.map((w, i) => {
           const globalIdx = chunkStart + i;
           const isCurrent = globalIdx === activeIdx;
+          const popP = isCurrent
+            ? spring({
+                frame: Math.max(0, (now - w.start) * fps),
+                fps,
+                config: { damping: 200, mass: 0.9 },
+                durationInFrames: 4,
+              })
+            : 1;
           return (
             <span
               key={`${globalIdx}-${w.word}`}
@@ -64,7 +82,7 @@ export const KineticCaptions: React.FC = () => {
                 fontSize: 38,
                 fontWeight: isCurrent ? 800 : 600,
                 color: isCurrent ? brandKit.colors.accent : brandKit.colors.textPrimary,
-                transform: isCurrent ? 'scale(1.06)' : 'scale(1)',
+                transform: isCurrent ? `scale(${interpolate(popP, [0, 1], [0.82, 1.08])})` : 'scale(1)',
                 display: 'inline-block',
               }}
             >

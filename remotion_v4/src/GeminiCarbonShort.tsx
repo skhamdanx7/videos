@@ -36,6 +36,14 @@ const SceneWrapper: React.FC<{ durationInFrames: number; children: React.ReactNo
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
+  const sweepP = interpolate(frame, [0, 10], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const sweepOpacity = interpolate(frame, [0, 2, 8, 11], [0, 1, 1, 0], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
   return (
     <div
       style={{
@@ -49,6 +57,20 @@ const SceneWrapper: React.FC<{ durationInFrames: number; children: React.ReactNo
         opacity: fadeOut,
       }}
     >
+      <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none' }}>
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            bottom: 0,
+            width: '14%',
+            left: `${interpolate(sweepP, [0, 1], [-20, 110])}%`,
+            background: 'linear-gradient(90deg, transparent, rgba(245,158,11,0.16), transparent)',
+            transform: 'skewX(-12deg)',
+            opacity: sweepOpacity,
+          }}
+        />
+      </div>
       {children}
     </div>
   );

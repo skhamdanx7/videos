@@ -43,6 +43,30 @@ export const AnimatedBackground: React.FC = () => {
         }}
       />
 
+      <svg
+        style={{
+          position: 'absolute',
+          top: '50%',
+          left: '50%',
+          width: 1100,
+          height: 1100,
+          transform: `translate(-50%, -58%) rotate(${t * 5}deg)`,
+        }}
+        viewBox="0 0 1100 1100"
+      >
+        <circle cx="550" cy="550" r="480" fill="none" stroke="rgba(245,158,11,0.14)" strokeWidth="1.5" strokeDasharray="3 16" />
+        <circle
+          cx="550"
+          cy="550"
+          r="380"
+          fill="none"
+          stroke="rgba(250,247,242,0.07)"
+          strokeWidth="1"
+          strokeDasharray="2 22"
+          transform={`rotate(${-t * 9} 550 550)`}
+        />
+      </svg>
+
       <div
         style={{
           position: 'absolute',

@@ -3,8 +3,8 @@
     "title": "Gemini 4 Carbon",
     "slug": "gemini-4-carbon-short",
     "fps": 30,
-    "durationInSeconds": 52.31,
-    "voice": "en-US-AndrewNeural",
+    "durationInSeconds": 68.24,
+    "voice": "en-IN-PrabhatNeural",
     "audio": {
       "voiceoverFile": "audio/voiceover.mp3",
       "bgMusicFile": "audio/ambient_pad.mp3",
@@ -16,7 +16,7 @@
     {
       "id": "part_01",
       "startSec": 0.0,
-      "endSec": 5.116,
+      "endSec": 7.228,
       "component": "HeroText",
       "sfx": "whoosh_soft",
       "props": {
@@ -29,8 +29,8 @@
     },
     {
       "id": "part_02",
-      "startSec": 5.116,
-      "endSec": 9.848,
+      "startSec": 7.228,
+      "endSec": 13.4,
       "component": "QuoteCard",
       "sfx": "pop_subtle",
       "props": {
@@ -43,8 +43,8 @@
     },
     {
       "id": "part_03",
-      "startSec": 9.848,
-      "endSec": 15.732,
+      "startSec": 13.4,
+      "endSec": 20.772,
       "component": "IconCallout",
       "sfx": "chime_gold",
       "props": {
@@ -74,8 +74,8 @@
     },
     {
       "id": "part_04",
-      "startSec": 15.732,
-      "endSec": 20.584,
+      "startSec": 20.772,
+      "endSec": 27.4,
       "component": "StatCard",
       "sfx": "counter_tick",
       "props": {
@@ -92,8 +92,8 @@
     },
     {
       "id": "part_05",
-      "startSec": 20.584,
-      "endSec": 24.62,
+      "startSec": 27.4,
+      "endSec": 33.188,
       "component": "HeroText",
       "sfx": "whoosh_soft",
       "props": {
@@ -106,8 +106,8 @@
     },
     {
       "id": "part_06",
-      "startSec": 24.62,
-      "endSec": 29.664,
+      "startSec": 33.188,
+      "endSec": 39.912,
       "component": "ComparisonCard",
       "sfx": "pop_subtle",
       "props": {
@@ -133,8 +133,8 @@
     },
     {
       "id": "part_07",
-      "startSec": 29.664,
-      "endSec": 34.468,
+      "startSec": 39.912,
+      "endSec": 46.156,
       "component": "StatCard",
       "sfx": "counter_tick",
       "props": {
@@ -151,8 +151,8 @@
     },
     {
       "id": "part_08",
-      "startSec": 34.468,
-      "endSec": 40.544,
+      "startSec": 46.156,
+      "endSec": 53.84,
       "component": "ComparisonCard",
       "sfx": "chime_gold",
       "props": {
@@ -184,8 +184,8 @@
     },
     {
       "id": "part_09",
-      "startSec": 40.544,
-      "endSec": 47.148,
+      "startSec": 53.84,
+      "endSec": 61.188,
       "component": "IconCallout",
       "sfx": "pop_subtle",
       "props": {
@@ -211,8 +211,8 @@
     },
     {
       "id": "part_10",
-      "startSec": 47.148,
-      "endSec": 52.306,
+      "startSec": 61.188,
+      "endSec": 68.242,
       "component": "HeroText",
       "sfx": "chime_gold",
       "props": {
