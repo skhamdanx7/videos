@@ -39,16 +39,16 @@ export const Chrome: React.FC<{ total: number }> = ({ total }) => {
   });
   return (
     <>
-      <div style={{ position: "absolute", left: 80, top: 88, display: "flex", alignItems: "center", gap: 18 }}>
+      <div style={{ position: "absolute", left: 80, top: 84, display: "flex", alignItems: "center", gap: 18 }}>
         <div style={{ width: 18, height: 18, borderRadius: 9, background: C.accent }} />
-        <div style={{ fontFamily: "var(--sans)", fontWeight: 700, fontSize: 28, letterSpacing: 6, color: "rgba(20,20,20,0.7)" }}>
+        <div style={{ fontFamily: "var(--bebas)", fontWeight: 400, fontSize: 36, letterSpacing: 8, color: "rgba(20,20,20,0.75)" }}>
           AI · FOR YOU
         </div>
       </div>
       <div
         style={{
           position: "absolute", right: 80, top: 88,
-          fontFamily: "var(--sans)", fontWeight: 600, fontSize: 28, color: "rgba(20,20,20,0.55)",
+          fontFamily: "var(--bebas)", fontWeight: 400, fontSize: 34, letterSpacing: 2, color: "rgba(20,20,20,0.55)",
         }}
       >
         {String(Math.floor(t / 60)).padStart(2, "0")}:{String(Math.floor(t % 60)).padStart(2, "0")}
