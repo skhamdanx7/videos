@@ -4,7 +4,11 @@ import { Background, Chrome } from "./Background";
 import {
   SceneHook, SceneTitle, SceneWrite, SceneCode, SceneOrganize, SceneLearn, SceneCTA, FadeSlide,
 } from "./scenes";
+import {
+  GHook, GTitle, GIndex, GSecurity, GAgentic, GPrice, GCTA, GFadeSlide,
+} from "./gemini_scenes";
 import { DURATION, SCENE_STARTS, DISPLAY, MONO } from "./theme";
+import { SCENE_STARTS_G, DURATION_G } from "./gemini_timing_cfg";
 
 const FONTS = `
 @font-face {
@@ -98,13 +102,64 @@ const Main: React.FC = () => (
   </AbsoluteFill>
 );
 
+
+const sg = SCENE_STARTS_G;
+const MainGemini: React.FC = () => (
+  <AbsoluteFill style={{ backgroundColor: "#F4F1EA", fontFamily: DISPLAY }}>
+    <style>{FONTS}</style>
+    <Background />
+    <SceneSlotG from={0} dur={sg[1]} center><GHook /></SceneSlotG>
+    <SceneSlotG from={sg[1]} dur={sg[2] - sg[1]} center><GTitle /></SceneSlotG>
+    <SceneSlotG from={sg[2]} dur={sg[3] - sg[2]} center><GIndex /></SceneSlotG>
+    <SceneSlotG from={sg[3]} dur={sg[4] - sg[3]}><GSecurity /></SceneSlotG>
+    <SceneSlotG from={sg[4]} dur={sg[5] - sg[4]}><GAgentic /></SceneSlotG>
+    <SceneSlotG from={sg[5]} dur={sg[6] - sg[5]} center><GPrice /></SceneSlotG>
+    <SceneSlotG from={sg[6]} dur={DURATION_G - sg[6]} center><GCTA /></SceneSlotG>
+    <Chrome total={DURATION_G} label="GEMINI · RACE" />
+    <Sequence from={9}>
+      <Audio src={staticFile("voice2.mp3")} />
+    </Sequence>
+    <Audio src={staticFile("pad.wav")} volume={0.9} />
+  </AbsoluteFill>
+);
+
+const SceneSlotG: React.FC<{
+  from: number; dur: number; center?: boolean; children: React.ReactNode;
+}> = ({ from, dur, center = false, children }) => (
+  <Sequence from={from} durationInFrames={dur}>
+    <GFadeSlide enter={0} leave={dur}>
+      <AbsoluteFill
+        style={{
+          padding: "0 90px",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "center",
+          alignItems: center ? "center" : "stretch",
+        }}
+      >
+        {children}
+      </AbsoluteFill>
+    </GFadeSlide>
+  </Sequence>
+);
+
 export const RemotionRoot: React.FC = () => (
-  <Composition
-    id="AIForYou"
-    component={Main}
-    durationInFrames={DURATION}
-    fps={30}
-    width={1080}
-    height={1920}
-  />
+  <>
+    <Composition
+      id="AIForYou"
+      component={Main}
+      durationInFrames={DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="GeminiCarbon"
+      component={MainGemini}
+      durationInFrames={DURATION_G}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+  </>
 );
