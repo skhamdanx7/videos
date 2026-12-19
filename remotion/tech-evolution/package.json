@@ -1,0 +1,19 @@
+{
+  "name": "remotion-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "remotion render src/index.ts TechEvolution out/how-technology-evolves.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "latest",
+    "@remotion/google-fonts": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "remotion": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "typescript": "latest"
+  }
+}

@@ -1,0 +1,457 @@
+[
+  {
+    "word": "Technology",
+    "start": 0.1,
+    "end": 0.785
+  },
+  {
+    "word": "never",
+    "start": 0.797,
+    "end": 1.038
+  },
+  {
+    "word": "walks",
+    "start": 1.05,
+    "end": 1.53
+  },
+  {
+    "word": "It",
+    "start": 1.877,
+    "end": 2.069
+  },
+  {
+    "word": "leaps",
+    "start": 2.081,
+    "end": 2.478
+  },
+  {
+    "word": "For",
+    "start": 2.826,
+    "end": 3.055
+  },
+  {
+    "word": "ten",
+    "start": 3.067,
+    "end": 3.235
+  },
+  {
+    "word": "thousand",
+    "start": 3.247,
+    "end": 3.596
+  },
+  {
+    "word": "years",
+    "start": 3.608,
+    "end": 3.992
+  },
+  {
+    "word": "progress",
+    "start": 4.149,
+    "end": 4.593
+  },
+  {
+    "word": "moved",
+    "start": 4.605,
+    "end": 4.87
+  },
+  {
+    "word": "slowly",
+    "start": 4.882,
+    "end": 5.363
+  },
+  {
+    "word": "from",
+    "start": 5.627,
+    "end": 5.771
+  },
+  {
+    "word": "stone",
+    "start": 5.783,
+    "end": 6.144
+  },
+  {
+    "word": "wheels",
+    "start": 6.156,
+    "end": 6.444
+  },
+  {
+    "word": "to",
+    "start": 6.456,
+    "end": 6.576
+  },
+  {
+    "word": "printing",
+    "start": 6.552,
+    "end": 6.877
+  },
+  {
+    "word": "presses",
+    "start": 6.889,
+    "end": 7.237
+  },
+  {
+    "word": "to",
+    "start": 7.25,
+    "end": 7.37
+  },
+  {
+    "word": "steam",
+    "start": 7.346,
+    "end": 7.706
+  },
+  {
+    "word": "engines",
+    "start": 7.718,
+    "end": 8.187
+  },
+  {
+    "word": "Then",
+    "start": 8.536,
+    "end": 8.776
+  },
+  {
+    "word": "silicon",
+    "start": 8.788,
+    "end": 9.173
+  },
+  {
+    "word": "changed",
+    "start": 9.185,
+    "end": 9.569
+  },
+  {
+    "word": "the",
+    "start": 9.581,
+    "end": 9.701
+  },
+  {
+    "word": "math",
+    "start": 9.653,
+    "end": 10.11
+  },
+  {
+    "word": "Computing",
+    "start": 10.459,
+    "end": 10.915
+  },
+  {
+    "word": "power",
+    "start": 10.927,
+    "end": 11.288
+  },
+  {
+    "word": "multiplied",
+    "start": 11.3,
+    "end": 11.865
+  },
+  {
+    "word": "by",
+    "start": 11.877,
+    "end": 11.997
+  },
+  {
+    "word": "a",
+    "start": 12.009,
+    "end": 12.129
+  },
+  {
+    "word": "million",
+    "start": 12.057,
+    "end": 12.466
+  },
+  {
+    "word": "times",
+    "start": 12.478,
+    "end": 12.826
+  },
+  {
+    "word": "in",
+    "start": 12.838,
+    "end": 12.958
+  },
+  {
+    "word": "a",
+    "start": 12.911,
+    "end": 13.031
+  },
+  {
+    "word": "single",
+    "start": 12.971,
+    "end": 13.319
+  },
+  {
+    "word": "lifetime",
+    "start": 13.331,
+    "end": 13.848
+  },
+  {
+    "word": "Every",
+    "start": 14.197,
+    "end": 14.509
+  },
+  {
+    "word": "layer",
+    "start": 14.521,
+    "end": 14.762
+  },
+  {
+    "word": "stacked",
+    "start": 14.774,
+    "end": 15.086
+  },
+  {
+    "word": "on",
+    "start": 15.098,
+    "end": 15.218
+  },
+  {
+    "word": "the",
+    "start": 15.158,
+    "end": 15.278
+  },
+  {
+    "word": "last",
+    "start": 15.254,
+    "end": 15.675
+  },
+  {
+    "word": "silicon",
+    "start": 15.999,
+    "end": 16.456
+  },
+  {
+    "word": "transistors",
+    "start": 16.709,
+    "end": 17.502
+  },
+  {
+    "word": "the",
+    "start": 17.742,
+    "end": 17.862
+  },
+  {
+    "word": "internet",
+    "start": 17.863,
+    "end": 18.271
+  },
+  {
+    "word": "and",
+    "start": 18.656,
+    "end": 18.776
+  },
+  {
+    "word": "now",
+    "start": 18.752,
+    "end": 18.908
+  },
+  {
+    "word": "neural",
+    "start": 18.92,
+    "end": 19.185
+  },
+  {
+    "word": "intelligence",
+    "start": 19.197,
+    "end": 19.87
+  },
+  {
+    "word": "The",
+    "start": 20.218,
+    "end": 20.399
+  },
+  {
+    "word": "telephone",
+    "start": 20.411,
+    "end": 20.915
+  },
+  {
+    "word": "took",
+    "start": 20.927,
+    "end": 21.096
+  },
+  {
+    "word": "seventy",
+    "start": 21.108,
+    "end": 21.54
+  },
+  {
+    "word": "five",
+    "start": 21.552,
+    "end": 21.889
+  },
+  {
+    "word": "years",
+    "start": 21.901,
+    "end": 22.189
+  },
+  {
+    "word": "to",
+    "start": 22.201,
+    "end": 22.321
+  },
+  {
+    "word": "reach",
+    "start": 22.322,
+    "end": 22.55
+  },
+  {
+    "word": "one",
+    "start": 22.562,
+    "end": 22.706
+  },
+  {
+    "word": "hundred",
+    "start": 22.718,
+    "end": 23.055
+  },
+  {
+    "word": "million",
+    "start": 23.067,
+    "end": 23.367
+  },
+  {
+    "word": "people",
+    "start": 23.379,
+    "end": 23.764
+  },
+  {
+    "word": "AI",
+    "start": 24.113,
+    "end": 24.473
+  },
+  {
+    "word": "did",
+    "start": 24.485,
+    "end": 24.605
+  },
+  {
+    "word": "it",
+    "start": 24.617,
+    "end": 24.737
+  },
+  {
+    "word": "in",
+    "start": 24.713,
+    "end": 24.833
+  },
+  {
+    "word": "just",
+    "start": 24.798,
+    "end": 25.002
+  },
+  {
+    "word": "two",
+    "start": 25.014,
+    "end": 25.146
+  },
+  {
+    "word": "months",
+    "start": 25.158,
+    "end": 25.639
+  },
+  {
+    "word": "Now",
+    "start": 25.988,
+    "end": 26.24
+  },
+  {
+    "word": "billions",
+    "start": 26.252,
+    "end": 26.673
+  },
+  {
+    "word": "of",
+    "start": 26.685,
+    "end": 26.805
+  },
+  {
+    "word": "signals",
+    "start": 26.781,
+    "end": 27.177
+  },
+  {
+    "word": "connect",
+    "start": 27.189,
+    "end": 27.55
+  },
+  {
+    "word": "in",
+    "start": 27.562,
+    "end": 27.682
+  },
+  {
+    "word": "real",
+    "start": 27.67,
+    "end": 27.899
+  },
+  {
+    "word": "time",
+    "start": 27.911,
+    "end": 28.223
+  },
+  {
+    "word": "learning",
+    "start": 28.536,
+    "end": 28.896
+  },
+  {
+    "word": "and",
+    "start": 28.956,
+    "end": 29.076
+  },
+  {
+    "word": "building",
+    "start": 29.064,
+    "end": 29.389
+  },
+  {
+    "word": "faster",
+    "start": 29.401,
+    "end": 29.846
+  },
+  {
+    "word": "every",
+    "start": 29.906,
+    "end": 30.098
+  },
+  {
+    "word": "second",
+    "start": 30.11,
+    "end": 30.591
+  },
+  {
+    "word": "First",
+    "start": 30.939,
+    "end": 31.444
+  },
+  {
+    "word": "humans",
+    "start": 31.721,
+    "end": 32.045
+  },
+  {
+    "word": "built",
+    "start": 32.057,
+    "end": 32.262
+  },
+  {
+    "word": "tools",
+    "start": 32.274,
+    "end": 32.73
+  },
+  {
+    "word": "Now",
+    "start": 33.079,
+    "end": 33.439
+  },
+  {
+    "word": "tools",
+    "start": 33.524,
+    "end": 33.848
+  },
+  {
+    "word": "think",
+    "start": 33.86,
+    "end": 34.161
+  }
+]
